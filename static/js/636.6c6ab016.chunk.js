@@ -1,0 +1,2 @@
+(self.webpackChunkcinema_finder=self.webpackChunkcinema_finder||[]).push([[636],{1636:(e,n)=>{n.printMsg=function(){console.log("This is a message from the demo package")}}}]);
+//# sourceMappingURL=636.6c6ab016.chunk.js.map
